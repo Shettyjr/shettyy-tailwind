@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-slate-900 text-white shadow-lg">
+  <div class="container mx-auto px-6 py-4 flex justify-between">
+    <h1 class="text-2xl font-bold">HTML Learning</h1>
+
+    <div class="space-x-6">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16">
+  <div class="text-center">
+    <h1 class="text-5xl font-bold">Gallery Photos</h1>
+    <p class="mt-4">Our Amazing Collection</p>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="container mx-auto py-12 px-6">
+
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <div class="overflow-hidden rounded-xl shadow-lg">
+        <img src="Image/T1.jpg"
+             alt="Training 1"
+             class="w-full h-72 object-cover hover:scale-110 transition duration-500">
+    </div>
+
+    <div class="overflow-hidden rounded-xl shadow-lg">
+        <img src="Image/T2.jpg"
+             alt="Training 2"
+             class="w-full h-72 object-cover hover:scale-110 transition duration-500">
+    </div>
+
+    <div class="overflow-hidden rounded-xl shadow-lg">
+        <img src="Image/T3.jpg"
+             alt="Training 3"
+             class="w-full h-72 object-cover hover:scale-110 transition duration-500">
+    </div>
+
+    <div class="overflow-hidden rounded-xl shadow-lg">
+        <img src="Image/T4.jpg"
+             alt="Training 4"
+             class="w-full h-72 object-cover hover:scale-110 transition duration-500">
+    </div>
+
+</div>
+
+</section>
+
+<footer class="bg-slate-900 text-white text-center py-4">
+  COPYRIGHT 2025 © A~S~JR
+</footer>
+
+</body>
+</html>
